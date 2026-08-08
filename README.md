@@ -55,3 +55,21 @@ stays consistent and easy to adjust. The splash, onboarding, driver
 match, and trip screens use the blush/coral backgrounds; the home,
 profile, settings, and FAQ screens use a white background with pink
 accents, matching how the original mockups were designed.
+
+## Screenshots
+<img width="602" height="940" alt="Screenshot 2026-08-08 073429" src="https://github.com/user-attachments/assets/922fa179-f21e-4e9e-820b-339dbd4be8a2" />
+<img width="602" height="940" alt="Screenshot 2026-08-08 073504" src="https://github.com/user-attachments/assets/1c700224-3070-4bdd-bc06-71acfadd3da2" />
+<img width="602" height="943" alt="Screenshot 2026-08-08 073537" src="https://github.com/user-attachments/assets/c59536d1-31fd-4493-8c39-709534c38935" />
+<img width="605" height="936" alt="Screenshot 2026-08-08 073617" src="https://github.com/user-attachments/assets/fb883c26-ac02-495a-b8e2-8ae3a7499801" />
+<img width="602" height="932" alt="Screenshot 2026-08-08 073702" src="https://github.com/user-attachments/assets/444adc30-fd66-4260-ad21-154e61ad60fb" />
+<img width="600" height="940" alt="Screenshot 2026-08-08 073731" src="https://github.com/user-attachments/assets/2a544091-d1cc-4ae7-914d-8d935cc765ab" />
+<img width="597" height="938" alt="Screenshot 2026-08-08 073801" src="https://github.com/user-attachments/assets/1cc08063-5727-4f4f-8adb-af1306590871" />
+<img width="600" height="941" alt="Screenshot 2026-08-08 073900" src="https://github.com/user-attachments/assets/763069ec-3391-4f90-a71d-3b1566f857ea" />
+
+
+
+
+
+
+
+
