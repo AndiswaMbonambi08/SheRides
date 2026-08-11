@@ -1,9 +1,8 @@
 # SheRides — frontend
 
-A Flutter frontend for SheRides, a women's safety-focused ride app.
-This covers the full screen flow from splash to profile, settings,
-and FAQ. It uses a warm blush and pink color palette throughout, and
-is built as a starting point to connect to your ASP.NET Core backend.
+Built to address a real safety gap in ride-sharing: verified, women-only rides with an accessible panic/SOS flow built in from the start, not bolted on as an afterthought.
+
+A Flutter frontend for SheRides, a women's safety-focused ride app. This covers the full screen flow from splash to profile, settings and FAQ. It uses a warm blush and pink color palette throughout and is built as a starting point to connect to your ASP.NET Core backend.
 
 ## Screens included
 
